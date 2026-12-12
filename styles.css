@@ -15,43 +15,44 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 /* Edu-e-Lite prominent brand logo */
+/* Header logo sizing and alignment */
 .site-logo {
     display: block;
-    width: 320px;
-    height: auto;
-    max-height: 100px;
+    width: 240px;
+    height: 65px;
+    max-height: 65px;
     object-fit: contain;
+    object-position: left center;
 }
 
-/* Give the header enough room */
 .brand {
     display: flex;
     align-items: center;
-    min-height: 100px;
+    min-height: 65px;
+    flex-shrink: 0;
 }
 
 /* Footer logo */
 .footer-brand .site-logo {
-    width: 280px;
-    max-height: 90px;
-    background: #ffffff;
-    padding: 8px 12px;
-    border-radius: 8px;
+    width: 240px;
+    height: auto;
+    max-height: 80px;
 }
 
-/* Mobile display */
+/* Mobile layout */
 @media (max-width: 700px) {
     .site-logo {
-        width: 240px;
-        max-height: 80px;
+        width: 180px;
+        height: 55px;
+        max-height: 55px;
     }
 
     .brand {
-        min-height: 85px;
+        min-height: 55px;
     }
 
     .footer-brand .site-logo {
-        width: 230px;
+        width: 200px;
     }
 }
 
