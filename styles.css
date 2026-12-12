@@ -211,3 +211,155 @@ p {
 }
 
 
+/* =========================================
+   EDU-E-LITE - SPACING OPTIMISATION
+   ========================================= */
+
+/* Reduce overall section spacing */
+.section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+/* About section */
+.intro-grid {
+    gap: 50px;
+    margin-top: 20px;
+}
+
+/* Programme section */
+.section-heading {
+    margin-bottom: 28px;
+    gap: 25px;
+}
+
+.programme-card {
+    min-height: 250px;
+    padding: 22px 23px;
+}
+
+.card-top {
+    margin-bottom: 18px;
+}
+
+/* Subjects section */
+.subjects-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.subject-feature {
+    padding: 26px;
+}
+
+.subject-feature-icon {
+    margin-bottom: 20px;
+}
+
+.subject-layout {
+    gap: 25px;
+}
+
+.subject-item {
+    padding: 16px 8px;
+}
+
+.topic-chips {
+    margin-top: 18px;
+}
+
+/* Teaching approach */
+.approach-grid {
+    gap: 55px;
+}
+
+.approach-section h2 {
+    margin: 12px 0;
+}
+
+.approach-steps article {
+    padding: 14px 0;
+}
+
+/* Why choose Edu-e-Lite */
+.why-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.why-grid {
+    gap: 50px;
+    margin-top: 18px;
+}
+
+/* Contact section */
+.contact-section {
+    padding: 65px 0;
+}
+
+.contact-grid {
+    gap: 55px;
+}
+
+.contact-location {
+    margin-top: 25px;
+}
+
+.enquiry-form {
+    padding: 25px;
+}
+
+/* Hero section */
+.hero {
+    padding-top: 55px;
+}
+
+.hero-grid {
+    min-height: 400px;
+    gap: 30px;
+}
+
+.hero-proof {
+    margin-top: 30px;
+}
+
+.hero-bottom {
+    margin-top: 25px;
+}
+
+/* Mobile spacing */
+@media (max-width: 700px) {
+    .section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+
+    .intro-grid,
+    .approach-grid,
+    .why-grid,
+    .contact-grid {
+        gap: 22px;
+    }
+
+    .programme-card {
+        min-height: auto;
+        padding: 22px;
+    }
+
+    .hero-grid {
+        min-height: auto;
+    }
+
+    .contact-section {
+        padding: 48px 0;
+    }
+
+    .why-section,
+    .subjects-section {
+        padding-top: 48px;
+        padding-bottom: 48px;
+    }
+}
+
+
+
