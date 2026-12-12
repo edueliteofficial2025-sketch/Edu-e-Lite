@@ -56,3 +56,158 @@
     }
 }
 
+/* ==================================
+   WEBSITE READABILITY IMPROVEMENTS
+   ================================== */
+
+/* Main text */
+body {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Paragraphs and descriptions */
+p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* Navigation */
+.nav-links {
+    font-size: 15px;
+    gap: 25px;
+}
+
+/* Hero section */
+.hero-lead {
+    font-size: 18px;
+}
+
+.hero-proof p {
+    font-size: 15px;
+}
+
+.hero-proof strong {
+    font-size: 16px;
+}
+
+/* Section labels */
+.eyebrow,
+.section-kicker {
+    font-size: 12px;
+}
+
+/* Programme cards */
+.programme-card p {
+    font-size: 15px;
+}
+
+.programme-card h3 {
+    font-size: 21px;
+}
+
+.card-tag {
+    font-size: 12px;
+}
+
+.text-link {
+    font-size: 14px;
+}
+
+/* Subject descriptions */
+.subject-feature > p,
+.subject-item p {
+    font-size: 15px;
+}
+
+.subject-item h3 {
+    font-size: 19px;
+}
+
+.topic-chips span {
+    font-size: 12px;
+}
+
+/* Teaching approach */
+.approach-lead {
+    font-size: 16px;
+}
+
+.approach-steps p {
+    font-size: 14px;
+}
+
+.approach-steps h3 {
+    font-size: 17px;
+}
+
+/* Why Edu-e-Lite */
+.why-points p {
+    font-size: 15px;
+}
+
+.why-points strong {
+    font-size: 16px;
+}
+
+/* Contact section and enquiry form */
+.contact-copy > p {
+    font-size: 16px;
+}
+
+.enquiry-form > p {
+    font-size: 15px;
+}
+
+.enquiry-form label {
+    font-size: 14px;
+}
+
+.enquiry-form input,
+.enquiry-form select,
+.enquiry-form textarea {
+    font-size: 15px;
+}
+
+.form-note {
+    font-size: 13px;
+}
+
+/* Buttons and footer */
+.button {
+    font-size: 15px;
+}
+
+.footer-main > p,
+.footer-main > a:last-child,
+.footer-bottom {
+    font-size: 13px;
+}
+
+/* Mobile readability */
+@media (max-width: 700px) {
+    body {
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    .nav-links {
+        font-size: 16px;
+    }
+
+    .hero-lead {
+        font-size: 16px;
+    }
+
+    .programme-card p,
+    .subject-feature > p,
+    .subject-item p,
+    .why-points p {
+        font-size: 15px;
+    }
+}
+
+
