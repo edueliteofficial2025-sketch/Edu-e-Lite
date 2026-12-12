@@ -18,9 +18,9 @@
 /* Header logo sizing and alignment */
 .site-logo {
     display: block;
-    width: 240px;
-    height: 65px;
-    max-height: 65px;
+    width: 230px;
+    height: 60px;
+    max-height: 60px;
     object-fit: contain;
     object-position: left center;
 }
