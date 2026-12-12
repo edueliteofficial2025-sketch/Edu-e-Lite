@@ -13,32 +13,45 @@
 @media(max-width:900px){.nav-links{gap:18px}.hero-grid{gap:15px}.hero-art{transform:scale(.9)}.intro-grid{gap:45px}.approach-grid,.contact-grid{gap:55px}.programme-card{padding:23px 20px}.programme-card h3{font-size:18px}}
 @media(max-width:700px){.container{width:min(100% - 36px,540px)}.section{padding:76px 0}.site-header{height:72px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:71px;left:0;right:0;background:#fff;padding:18px 24px 24px;box-shadow:0 18px 25px #101d3a12;flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links>a{padding:13px 4px;border-bottom:1px solid var(--line)}.nav-links .nav-cta{text-align:center;margin-top:12px;border:0;padding:13px}.hero{padding-top:65px}.hero-grid{grid-template-columns:1fr;gap:5px}.hero-copy{position:relative;z-index:2}.hero h1{font-size:clamp(39px,11vw,55px);letter-spacing:-2.5px}.hero-lead{font-size:14px}.hero-art{height:350px;transform:none;margin-top:0}.code-window{width:min(370px,86%)}.math-card{left:0;top:42px}.ai-card{right:0;bottom:48px}.hero-bottom{margin-top:20px;display:block;line-height:2}.degree-list{margin-top:8px;gap:10px;flex-wrap:wrap;font-size:9px}.intro-grid,.section-heading,.subject-layout,.approach-grid,.why-grid,.contact-grid{grid-template-columns:1fr;display:grid;gap:25px}.intro-grid{margin-top:20px}.intro-text .large-copy{font-size:16px}.section-heading{align-items:start;margin-bottom:30px}.section-heading>p{max-width:500px}.programme-grid{grid-template-columns:1fr}.programme-card{min-height:auto}.programme-card p{min-height:0}.subject-layout{gap:18px}.subject-feature{padding:27px}.approach-grid{gap:40px}.why-grid{gap:20px}.contact-grid{gap:45px}.contact-section{padding:76px 0}.footer-main{grid-template-columns:1fr;gap:15px}.footer-main>p{max-width:320px}.footer-bottom{gap:15px}.contact-copy h2,.approach-section h2{font-size:40px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-/* Edu-e-Lite official logo */
+
+/* Edu-e-Lite prominent brand logo */
 .site-logo {
     display: block;
-    width: 220px;
+    width: 320px;
     height: auto;
-    max-height: 65px;
+    max-height: 100px;
     object-fit: contain;
 }
 
-/* Footer logo visibility */
-.footer-brand .site-logo {
-    width: 210px;
-    max-height: 65px;
-    background: #ffffff;
-    padding: 6px 10px;
-    border-radius: 6px;
+/* Give the header enough room */
+.brand {
+    display: flex;
+    align-items: center;
+    min-height: 100px;
 }
 
-/* Mobile logo adjustment */
+/* Footer logo */
+.footer-brand .site-logo {
+    width: 280px;
+    max-height: 90px;
+    background: #ffffff;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* Mobile display */
 @media (max-width: 700px) {
     .site-logo {
-        width: 175px;
-        max-height: 55px;
+        width: 240px;
+        max-height: 80px;
+    }
+
+    .brand {
+        min-height: 85px;
     }
 
     .footer-brand .site-logo {
-        width: 190px;
+        width: 230px;
     }
 }
+
